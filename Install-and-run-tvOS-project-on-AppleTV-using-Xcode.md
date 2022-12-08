@@ -97,3 +97,7 @@ At this point, we're ready to install/debug SystemHealthAlerts on the connected 
 - Having your AppleTV device selected as output platform, go to menu `Product > Run` or `CMD+R`
 
 If all's good, you'll eventually see the app installs and run/debug on your AppleTV.
+
+To stop the build/run, click on the stop-icon or choose from menu `Product > Stop`:
+
+![image](https://user-images.githubusercontent.com/24370870/206444392-f57dbdfc-e42f-448f-a90f-7e37cbe83127.png)
