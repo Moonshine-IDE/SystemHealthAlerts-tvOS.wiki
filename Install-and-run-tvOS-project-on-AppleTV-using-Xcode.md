@@ -2,6 +2,7 @@
 
 - Xcode
 - Apple Developer Account (should enable with "Certificates, Identifiers & Profiles")
+- GBAuth
 
 ## Profile and identifiers
 
@@ -75,6 +76,8 @@ Double-click on the `Prominic.NET,Inc / Admin` entry, this should open you a new
 We're possibly good at this point. Close all the popup windows and go to the next section.
 
 ## Run/Install on device
+
+Make sure GBAuth is running and you have access to System Dashboard.
 
 Back to Xcode, click on the root node of SystemHealthAlerts project in the sidebar. This shall open you the project's settings tab. Click on the "Signing & Capabilities" tab.
 
