@@ -29,7 +29,7 @@ UDID unique device identifier of 40-digit hexa-decimal characters'. To get your 
 
 If your device properly connected, Xcode should display it.
 
-![image](https://user-images.githubusercontent.com/24370870/206436466-cfe5b96e-1838-4116-ac9c-a4411642940b.png)
+![image](https://user-images.githubusercontent.com/24370870/206445852-bbde9abc-39ef-43d2-9849-a7bb9a424357.png)
 
 You can copy the `Identifier` value from above window and create a new `Device` at Apple Developer Account.
 
